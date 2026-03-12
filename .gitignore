@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# Archivos generados por los agentes
+*.md
+!README.md
+plan_de_estudio.md
+retroalimentacion_ensayo.md
+flashcards.txt
+flashcards.csv
+mi_cv.md
+reporte_becas.md
+apuntes_ejemplo.txt
+ensayo_ejemplo.txt
+
+# Uploads del servicio (archivos de usuarios, no del repo)
+servicio/uploads/*
+!servicio/uploads/.gitkeep
+
+# Caché del servicio
+servicio/__pycache__/
+
+# Variables de entorno (nunca versionar)
+.env
+servicio/.env
